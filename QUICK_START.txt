@@ -1,0 +1,21 @@
+BANKING MANAGEMENT SYSTEM — QUICK START
+
+1. Create a database in pgAdmin 4 named: Banking_Management_System
+2. Open Query Tool for that database.
+3. Run these files in order:
+   sql/01_schema.sql
+   sql/02_functions_triggers.sql
+   sql/03_sample_data.sql
+   sql/04_reports_queries.sql
+4. Test:
+   SELECT * FROM account;
+   SELECT fn_deposit(1, 1000, 'Test deposit');
+   SELECT fn_withdraw(1, 200, 'Test withdrawal');
+   SELECT fn_transfer(2, 1, 500, 'Test transfer');
+5. View audit records:
+   SELECT * FROM audit_log ORDER BY audit_id DESC;
+
+IMPORTANT:
+- Sample data is fictional.
+- Run sample_data.sql only once on a fresh database to avoid unique-key conflicts.
+- This is an academic prototype, not a production banking system.

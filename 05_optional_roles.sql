@@ -1,0 +1,15 @@
+-- OPTIONAL: Run as a PostgreSQL administrator.
+-- Change passwords before use. Do not use these sample credentials in production.
+-- CREATE ROLE bank_readonly LOGIN PASSWORD 'CHANGE_THIS_PASSWORD';
+-- GRANT CONNECT ON DATABASE "Banking_Management_System" TO bank_readonly;
+-- GRANT USAGE ON SCHEMA public TO bank_readonly;
+-- GRANT SELECT ON ALL TABLES IN SCHEMA public TO bank_readonly;
+-- ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO bank_readonly;
+
+-- Example staff role with limited permissions:
+-- CREATE ROLE bank_staff LOGIN PASSWORD 'CHANGE_THIS_PASSWORD';
+-- GRANT CONNECT ON DATABASE "Banking_Management_System" TO bank_staff;
+-- GRANT USAGE ON SCHEMA public TO bank_staff;
+-- GRANT SELECT, INSERT, UPDATE ON customer, account, account_holder TO bank_staff;
+-- GRANT SELECT, INSERT ON account_transaction TO bank_staff;
+-- GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO bank_staff;
